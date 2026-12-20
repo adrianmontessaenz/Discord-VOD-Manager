@@ -15,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - `.env.example` with the required variable names (2026-11-10).
 
 ### Changed
+- Network convention: Yggdrasil moved to port 8100 (docs and tests use `http://localhost:8100`); Ratatoskr's own reserved port is 8102 and, when it gets a web UI, it will be published at `https://atlas.tail5f02ba.ts.net/smash/ratatoskr` (no port).
 - `!update_frequently` / `!stop_updates` are now stored in SQLite and survive restarts; one shared loop replaces the per-channel tasks (2026-11-11).
 - `!add_youtube_channel` registers the channel in Yggdrasil first and stores nothing if that fails; `!remove_youtube_channel` removes it from Yggdrasil only when no other text channel uses it; `!list_youtube_channels` marks channels Yggdrasil does not watch (2026-11-11).
 - `!get_old_videos` reads from Yggdrasil (local cache if it is down) (2026-11-11).

@@ -12,7 +12,7 @@ def fake():
 
 @pytest.fixture
 def client(fake):
-    return YggdrasilClient("http://y:8000/", "secret", http=fake)
+    return YggdrasilClient("http://y:8100/", "secret", http=fake)
 
 
 def test_sends_bearer_token(client, fake):

@@ -14,7 +14,7 @@ VODs of YouTube channels (watched by Yggdrasil) for Super Smash Bros. tournament
 Ratatoskr is the squirrel of Norse myth that runs up and down Yggdrasil carrying messages between the eagle and the serpent: this bot carries Smash VODs to the Discord servers that want them. The project (repository `Discord-VOD-Manager`) belongs to the Smash group of apps, whose shared backend will be the tree Yggdrasil. See [minerva.yaml](minerva.yaml), the [roadmap](docs/roadmap.md), the [architecture](docs/architecture.md) and the [changelog](CHANGELOG.md).
 
 ## **Configuration**
-Copy `.env.example` to `.env` and set `DISCORD_BOT_TOKEN`, `YGGDRASIL_URL` (e.g. `http://localhost:8000`) and `YGGDRASIL_TOKEN`. Without the Yggdrasil variables the bot starts but only serves VODs from its local cache.
+Copy `.env.example` to `.env` and set `DISCORD_BOT_TOKEN`, `YGGDRASIL_URL` (e.g. `http://localhost:8100`) and `YGGDRASIL_TOKEN`. Without the Yggdrasil variables the bot starts but only serves VODs from its local cache.
 
 ## **Features**
 
